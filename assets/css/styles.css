@@ -1395,6 +1395,8 @@
   }
 
   /* CLIENT TIERS */
+  .sticker-wall { background: #000; line-height: 0; scroll-margin-top: 64px; }
+  .sticker-wall img { display: block; width: 100%; height: auto; }
   .clients-strip { padding: 64px 24px;  background: #131232; position: relative; overflow: hidden; }
   .clients-invert-lens {
     position: absolute;
