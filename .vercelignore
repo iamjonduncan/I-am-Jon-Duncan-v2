@@ -6,6 +6,7 @@ update-html-images.js
 serve.js
 jonduncan-wireframe_5.html
 avec-sans.html
+work/_template.html
 
 # Original source images — WebP variants are used in production
 img/*.jpg

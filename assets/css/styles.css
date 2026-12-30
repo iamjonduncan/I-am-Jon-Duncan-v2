@@ -309,8 +309,26 @@
     font-weight: 400;
     line-height: 1.05;
   }
+  @media (min-width: 768px) and (max-width: 1500px) {
+    /* Keep the tagline clear of the figure */
+    .hero-vhs-sub { max-width: 38vw; }
+  }
   @media (max-width: 767px) {
     .hero-vhs-sub { display: none; }
+    /* Headline sits in a strip under the video */
+    .hero { aspect-ratio: auto; }
+    .hero-video {
+      position: static;
+      display: block;
+      height: auto;
+      aspect-ratio: 16 / 9;
+    }
+    .hero-vhs-group {
+      position: static;
+      padding: 12px 24px 14px;
+      background: var(--green);
+    }
+    .hero-vhs-label { font-size: 17px; line-height: 1.1; }
   }
   /* VHS label */
   .vhs-label {
@@ -1019,25 +1037,8 @@
   .showreel-bg-placeholder {
     position: absolute;
     inset: 0;
-    background-image:
-      linear-gradient(135deg, rgba(8, 11, 20, 0.58) 0%, rgba(13, 13, 34, 0.48) 40%, rgba(8, 8, 16, 0.62) 100%),
-      url("../../img/u2-background.webp");
-    background-image:
-      linear-gradient(135deg, rgba(8, 11, 20, 0.58) 0%, rgba(13, 13, 34, 0.48) 40%, rgba(8, 8, 16, 0.62) 100%),
-      image-set(
-        url("../../img/u2-background-1366.webp") 1x,
-        url("../../img/u2-background-1600.webp") 2x
-      );
-    background-image:
-      linear-gradient(135deg, rgba(8, 11, 20, 0.58) 0%, rgba(13, 13, 34, 0.48) 40%, rgba(8, 8, 16, 0.62) 100%),
-      -webkit-image-set(
-        url("../../img/u2-background-1366.webp") 1x,
-        url("../../img/u2-background-1600.webp") 2x
-      );
+    background-image: linear-gradient(135deg, rgba(8, 11, 20, 0.58) 0%, rgba(13, 13, 34, 0.48) 40%, rgba(8, 8, 16, 0.62) 100%);
     background-color: #080b14;
-    background-size: cover;
-    background-position: center center;
-    background-repeat: no-repeat;
     opacity: 1;
   }
   .showreel-inner {
@@ -1910,6 +1911,7 @@
     }
     .project-overview-body {
       grid-template-columns: 1fr;
+      row-gap: 28px;
     }
     .project-media-column {
       margin-left: 0;

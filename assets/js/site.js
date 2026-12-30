@@ -134,8 +134,7 @@ document.querySelectorAll('.work-item').forEach(item => {
   if (item.closest('a')) return;
   item.style.cursor = 'pointer';
   item.addEventListener('click', () => {
-    const target = item.dataset.url || 'work-detail.html';
-    window.location.href = target;
+    if (item.dataset.url) window.location.href = item.dataset.url;
   });
 });
 
